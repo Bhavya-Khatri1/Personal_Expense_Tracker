@@ -1,0 +1,9 @@
+Application Flow:
+
+1. MainApp initializes database and starts application.
+2. User signs up or logs in.
+3. Dashboard displays expense statistics.
+4. AddExpense inserts records into SQLite database.
+5. ViewExpenses displays stored records.
+6. AdvancedOperations performs calculations and filtering.
+7. DatabaseHelper handles all SQL operations.
