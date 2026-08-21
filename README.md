@@ -1,10 +1,10 @@
-# 💰 Personal Expense Tracker
+# Personal Expense Tracker
 
 A Java Swing based desktop application used to manage and track daily expenses using SQLite database integration.
 
 ---
 
-## ✨ Features
+## Features
 
 - User Signup & Login
 - Add Expenses
@@ -16,7 +16,7 @@ A Java Swing based desktop application used to manage and track daily expenses u
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 
 - Java
 - Java Swing
@@ -26,7 +26,7 @@ A Java Swing based desktop application used to manage and track daily expenses u
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```bash
 PersonalExpenseTracker/
@@ -46,7 +46,7 @@ PersonalExpenseTracker/
 
 ---
 
-## 🚀 How To Run
+## How To Run
 
 1. Open the project in BlueJ / VS Code / IntelliJ IDEA
 
@@ -62,7 +62,7 @@ MainApp.java
 
 ---
 
-## 🧠 Application Workflow
+## Application Workflow
 
 ```text
 Login / Signup
@@ -78,30 +78,30 @@ Login / Signup
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
-### 🔑 Login Page
+### Login Page
 
 <img width="484" height="424" alt="Screenshot (357)" src="https://github.com/user-attachments/assets/5dd7ba3a-bc91-492c-b2c9-c3e0de6652b0" />
 
 
 ---
 
-### 📊 Dashboard
+### Dashboard
 
 <img width="1225" height="741" alt="Screenshot (359)" src="https://github.com/user-attachments/assets/f0f878d0-fa81-4ede-84cd-f1aed0a58435" />
 
 
 ---
 
-### ➕ Add Expense
+### Add Expense
 
 <img width="602" height="536" alt="Screenshot (360)" src="https://github.com/user-attachments/assets/205966a0-8c9f-41e0-807c-4d2f033caf5e" />
 
 
 ---
 
-## 👨‍💻 Developed By
+## Developed By
 
 - Bhavya Khatri
 - Chhapola Pardhum Kumar
@@ -109,6 +109,6 @@ Login / Signup
 
 ---
 
-## 📌 Academic Project
+## Academic Project
 
 Developed as a Programmin in Java mini project using Swing GUI and SQLite database.
